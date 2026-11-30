@@ -23,7 +23,7 @@
 👉 **[Install Social Cleaner for Facebook from the Chrome Web Store](https://chromewebstore.google.com/detail/social-cleaner-for-facebo/ooelhnjhchfkeijjeilnjnoelhinmcob?utm_source=github&utm_medium=readme)**
 
 <p align="center">
-  <img src="assets/screenshots/clean.png" width="760" alt="Social Cleaner for Facebook side panel: choose what to clean">
+  <img src="assets/clean.png" width="760" alt="Social Cleaner for Facebook side panel: choose what to clean">
 </p>
 
 ## What you can clean on Facebook
@@ -51,7 +51,7 @@
 5. **Run and confirm**: watch live progress, pause or stop anytime, and export a CSV log.
 
 <p align="center">
-  <img src="assets/screenshots/test-scan.png" width="760" alt="Test scan highlights Facebook items before deleting">
+  <img src="assets/test-scan.png" width="760" alt="Test scan highlights Facebook items before deleting">
 </p>
 
 ## Features
@@ -69,7 +69,7 @@
 - ✅ 6 languages: English, Tiếng Việt, Español, Português, Bahasa Indonesia, Français
 
 <p align="center">
-  <img src="assets/screenshots/progress.png" width="760" alt="Bulk delete progress with pause and CSV export">
+  <img src="assets/progress.png" width="760" alt="Bulk delete progress with pause and CSV export">
 </p>
 
 ## Free plan
