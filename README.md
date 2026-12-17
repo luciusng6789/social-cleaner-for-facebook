@@ -5,7 +5,7 @@
 <h1 align="center">Social Cleaner for Facebook</h1>
 
 <p align="center">
-  <b>Bulk delete Facebook comments, posts, likes, tags and search history in minutes</b><br>
+  <b>Bulk delete Facebook comments, posts, likes, tags, search history and Messenger messages in minutes</b><br>
   Free Chrome extension · runs locally · no password · no sign-up
 </p>
 
@@ -41,6 +41,8 @@
 | Liked and followed Pages | Unfollow |
 | Friends | Unfriend |
 | Search history and watched videos | Clear |
+| Messenger conversations | Archive or delete chats in bulk |
+| Your Messenger messages | Unsend for everyone or remove for you |
 
 ## How it works
 
@@ -61,6 +63,8 @@
 - ✅ Remove tags from photos and posts
 - ✅ Leave multiple Facebook groups at once
 - ✅ Clear Facebook search history and watched videos
+- ✅ Bulk delete or archive Messenger chats
+- ✅ Unsend all your messages in a Messenger conversation
 - ✅ Date range and keyword filters, plus a keep-list to protect what matters
 - ✅ Free Test scan before anything is removed
 - ✅ Live progress (processed / total), pause, resume, stop
@@ -107,6 +111,9 @@ The extension clicks Facebook's own buttons in your Activity Log, at a pace you 
 
 **Can deleted items be restored?**
 No. Deleting, leaving groups and unfriending cannot be undone. Always run a Test scan first.
+
+**How do I delete all my Facebook Messenger messages?**
+To remove chats, choose *Messenger conversations → Delete* (or *Archive* to keep them restorable). To take back what you sent, open the chat and choose *Unsend your messages → Unsend for everyone*.
 
 **Which browsers are supported?**
 Google Chrome and Chromium-based browsers that support the Chrome Web Store and side panel (Edge, Brave, Opera, etc.).
